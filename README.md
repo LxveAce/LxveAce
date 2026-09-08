@@ -54,7 +54,7 @@ I'm an Electrical Field Engineer on data center builds. Outside work I build har
 
 ## Projects
 
-**[Cyber Controller](https://github.com/LxveAce/cyber-controller)** connects firmware flashing, device controls and serial tools in one desktop and web interface. It is under active development; see the repository for current releases, supported hardware and known limits.
+[Cyber Controller](https://github.com/LxveAce/cyber-controller) brings firmware flashing, device controls and serial tools together on desktop and web. I’m still working on it. It supports most ESP32 firmware and hardware, plus other devices. The repository lists what works.
 
 [LxveOS](https://github.com/LxveAce/lxveos) is ESP32 firmware built around explicit board profiles and a shared capability manifest. It is still in development. A successful build is only part of board support. Displays, pin mappings, and peripherals need their own testing.
 
