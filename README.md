@@ -4,16 +4,12 @@
 
 ---
 
-I'm an Electrical Field Engineer on data center builds. Outside work I build hardware and software under LxveLabs. I work on ESP32 boards and write desktop tools to help with my builds.
+I'm an electrical field engineer on data center builds. Outside work I run LxveLabs, where I build ESP32 hardware and write the desktop tools I use to control the boards and work with their firmware.
 
-### What I build
-
-- Device controllers and firmware tools for ESP32 projects
-- PCBs, plus soldering, laser engraving and industrial printing
-- Honda and Acura K-series builds and tuning
+I design and solder PCBs, do laser engraving and industrial printing, and build and tune Honda and Acura K-series engines.
 
 <details>
-<summary><b>🧰 Tech &amp; tools</b></summary>
+<summary><b>Tools I use</b></summary>
 
 <br>
 
@@ -54,16 +50,15 @@ I'm an Electrical Field Engineer on data center builds. Outside work I build har
 
 ## Projects
 
-[Cyber Controller](https://github.com/LxveAce/cyber-controller) brings firmware flashing, device controls and serial tools together on desktop and web. I’m still working on it. It supports most ESP32 firmware and hardware, plus other devices. The repository lists what works.
+[Cyber Controller](https://github.com/LxveAce/cyber-controller) is the desktop and web app I'm building to flash firmware, control devices and read serial output. It supports most ESP32 hardware and firmware, plus some other devices. Check the repo for your board.
 
-[LxveOS](https://github.com/LxveAce/lxveos) is ESP32 firmware built around explicit board profiles and a shared capability manifest. It is still in development. A successful build is only part of board support. Displays, pin mappings, and peripherals need their own testing.
+[LxveOS](https://github.com/LxveAce/lxveos) is my ESP32 firmware. Each board has a profile, and the firmware uses a shared capability manifest. I'm still working on it. Even when a build passes, I need to check the display, pin mappings and peripherals on the board.
 
-[Universal Flasher](https://github.com/LxveAce/universal-flasher) contains firmware catalogs and flashing tools, with supporting work being carried into Cyber Controller's web flasher. Image availability and verification vary by profile. The README covers supported paths and limits.
+[Universal Flasher](https://github.com/LxveAce/universal-flasher) holds my firmware catalogs and flashing tools. I'm bringing some of that work into Cyber Controller's web flasher. Each profile has its own list of available images and verification status. The README lists what works and where the limits are.
 
+[Dead Man's Switch](https://github.com/LxveAce/deadmans-switch) is my ESP32 provisioning project for people who want to protect their devices and data. Read the provisioning limits and safety notes first. Some operations are irreversible. The hardware results apply only to the boards and tests listed in the repo.
 
-[Dead Man's Switch](https://github.com/LxveAce/deadmans-switch) is an ESP32 provisioning project for protecting an owner's device and data. It includes irreversible operations, so its documented limits and safety guidance matter. Hardware results apply to the particular boards and tests recorded in the project.
-
-[Tag Studio](https://github.com/LxveAce/tag-studio) is my label and tag design application under the separate ExpertTags brand. It combines a layout canvas, barcodes, data merge, and print/export tools. Development is currently parked. Existing releases, templates, and documentation remain available.
+[Tag Studio](https://github.com/LxveAce/tag-studio) is the label and tag designer I built under a separate brand, ExpertTags. You can lay out a tag on the canvas, add barcodes, merge data and print or export the result. I've paused development, but the releases, templates and docs are still available.
 
 [Civic SI Build](https://github.com/LxveAce/Civic-SI-Build) tracks my 2009 Civic SI (FG2) K20Z3 build in Git. I keep the bolt-ons, maintenance, install guides, parts research and Hondata FlashPro tuning notes there. A Python script turns them into printable guides.
 
