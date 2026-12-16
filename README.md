@@ -74,3 +74,11 @@ I design and solder PCBs, do laser engraving and industrial printing, and build 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LxveAce/LxveAce/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/LxveAce/LxveAce/output/github-contribution-grid-snake.svg">
 </picture>
+
+<details>
+<summary>Who made the graphics?</summary>
+
+Thanks to DenverCoder1 for [Readme Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) (MIT) and the [Shields.io contributors](https://github.com/badges/shields) for the badges (Apache-2.0 for the main project).
+[Platane's snk](https://github.com/Platane/snk) draws the snake from my contribution graph. [CrazyMax's GitHub Pages action](https://github.com/crazy-max/ghaction-github-pages) (MIT) publishes the SVGs to the `output` branch.
+
+</details>
