@@ -4,7 +4,7 @@
 
 ---
 
-I'm an electrical field engineer on data center builds. Outside work I run LxveLabs, where I build ESP32 hardware and write the desktop tools I use to control the boards and work with their firmware.
+I'm an electrical field engineer on data center builds. I run LxveLabs outside work. I build ESP32 boards and write the desktop tools I use to control them and flash firmware.
 
 I design and solder PCBs, do laser engraving and industrial printing, and build and tune Honda and Acura K-series engines.
 
@@ -52,15 +52,15 @@ I design and solder PCBs, do laser engraving and industrial printing, and build 
 
 [Cyber Controller](https://github.com/LxveAce/cyber-controller) is the desktop and web app I'm building to flash firmware, control devices and read serial output. It supports most ESP32 hardware and firmware, plus some other devices. Check the repo for your board.
 
-[LxveOS](https://github.com/LxveAce/lxveos) is my ESP32 firmware. Each board has a profile, and the firmware uses a shared capability manifest. I'm still working on it. Even when a build passes, I need to check the display, pin mappings and peripherals on the board.
+[LxveOS](https://github.com/LxveAce/lxveos) is the ESP32 firmware I'm working on. The boards share a capability manifest, but each has its own profile. Once a build passes, I still need to check the display, pin mappings and peripherals on that board.
 
-[Universal Flasher](https://github.com/LxveAce/universal-flasher) holds my firmware catalogs and flashing tools. I'm bringing some of that work into Cyber Controller's web flasher. Each profile has its own list of available images and verification status. The README lists what works and where the limits are.
+[Universal Flasher](https://github.com/LxveAce/universal-flasher) is where I keep my firmware catalogs and flashing tools. I'm bringing some of that work into Cyber Controller's web flasher. Image availability and verification vary by profile. See the README for supported options and limits.
 
 [Dead Man's Switch](https://github.com/LxveAce/deadmans-switch) is my ESP32 provisioning project for people who want to protect their devices and data. Read the provisioning limits and safety notes first. Some operations are irreversible. The hardware results apply only to the boards and tests listed in the repo.
 
 [Tag Studio](https://github.com/LxveAce/tag-studio) is the label and tag designer I built under a separate brand, ExpertTags. You can lay out a tag on the canvas, add barcodes, merge data and print or export the result. I've paused development, but the releases, templates and docs are still available.
 
-[Civic SI Build](https://github.com/LxveAce/Civic-SI-Build) tracks my 2009 Civic SI (FG2) K20Z3 build in Git. I keep the bolt-ons, maintenance, install guides, parts research and Hondata FlashPro tuning notes there. A Python script turns them into printable guides.
+[Civic SI Build](https://github.com/LxveAce/Civic-SI-Build) is my build log for a 2009 Civic SI coupe (FG2) with a K20Z3. I track the bolt-ons and maintenance in Git alongside my parts research, install guides and Hondata FlashPro tuning notes. A Python script turns the notes into guides I can print.
 
 ## Connect
 
